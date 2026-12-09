@@ -1,0 +1,13 @@
+Test Cases — SmartBook Store
+TC-01: User Registration with Valid Data
+Steps: Enter a valid email and password, then click Sign up.
+Expected Result: Account is created and confirmation message appears.
+TC-02: Login with Invalid Password
+Steps: Enter a valid email and wrong password, then click Log in.
+Expected Result: Error message is displayed and user stays logged out.
+TC-03: Search Book by Title
+Steps: Enter book title in search bar and press Enter.
+Expected Result: Matching books are shown in search results.
+TC-04: Add Book to Shopping Cart
+Steps: Open a book page and click Add to cart.
+Expected Result: Book is added to cart and item count increases.
