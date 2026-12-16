@@ -1,2 +1,2 @@
 # smartbook-store-qa
-Автор тест-кейсів: Інеса
+Version 2.0
